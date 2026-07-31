@@ -1,0 +1,12 @@
+input {
+  padding: 10px;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #fff;
+  color: #fff;
+}
+
+
+form {
+    border-radius: 10px;
+}
